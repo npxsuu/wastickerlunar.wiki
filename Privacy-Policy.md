@@ -1,0 +1,1 @@
+AE Sticker App (the "app") does not collect or offer to share any personal information or Personally Identifiable Information (PII). 
